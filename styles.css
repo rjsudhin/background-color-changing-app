@@ -28,4 +28,5 @@ body {
   font-weight: bold;
   text-transform: uppercase;
   font-size: 1rem;
+  cursor: pointer;
 }
